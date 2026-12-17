@@ -19,6 +19,7 @@ index.html          Homepage: hero, featured work (games/apps), tools, browser t
 apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae,
                     wishweaver, vibegaffer, sri-calendar, gmat-trainer, humanizer, chessapex.
 privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, linguatomo, silvae).
+services.html       Services & custom software page (freelance, audits, sponsorships).
 privacy.html        Site-wide privacy policy.  terms.html  ToS.  support.html  Support.
 contact.html        Contact page (form).  thank-you.html  Post-submit redirect target.
 404.html            Served at ANY missing URL by GitHub Pages → absolute paths only.
@@ -66,8 +67,12 @@ product. `js/main.js` parses it and drives both the **quick-view modal** and the
   `live` → "Live · Free", `free` → "Free · Open source", `private` for unreleased/private.
 - **Claims must match the product's own privacy policy** (e.g. Silvae photo-ID is
   server-side via Plant.id/PlantNet — never call it "on-device"; Silvae requires an account).
-- Free claims: no ads, no paywalls, no data selling — keep consistent across cards, FAQs,
-  `privacy.html` and JSON-LD (FAQPage JSON-LD text must equal the on-page FAQ answer).
+- Free claims: the core of each product is free to use, with no ads today; optional paid
+  extras or clearly-labelled sponsorships may be added later. Do not make “free forever /
+  no ads ever” promises. Never promise data selling. Keep wording consistent across cards,
+  FAQs, `privacy.html` and JSON-LD (FAQPage JSON-LD text must equal the on-page FAQ answer).
+  If ads or paid tiers actually launch, update `privacy.html`, the product policies and Play
+  Data Safety/Ads declarations in the same pass.
 
 ## Conventions
 
