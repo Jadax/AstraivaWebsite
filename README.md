@@ -16,8 +16,9 @@ the independent studio of Tushant Sharma. Live at https://astraiva.app via GitHu
 index.html          Homepage: hero, featured work (games/apps), tools, browser tools,
                     studio, FAQ, contact CTA. Holds #product-data JSON (below) + JSON-LD
                     (Organization, WebSite, ItemList of all products, FAQPage).
-apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae.
-privacy/*.html      Per-product privacy policies (same four products).
+apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae,
+                    wishweaver, vibegaffer, sri-calendar, gmat-trainer, humanizer, chessapex.
+privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, linguatomo, silvae).
 privacy.html        Site-wide privacy policy.  terms.html  ToS.  support.html  Support.
 contact.html        Contact page (form).  thank-you.html  Post-submit redirect target.
 404.html            Served at ANY missing URL by GitHub Pages → absolute paths only.
@@ -27,7 +28,8 @@ js/consent.js       Consent banner + consent-gated tracker loader.
 css/style.css       Design tokens (dark default, [data-theme="light"] overrides),
                     components, responsive (breakpoints: 920px, 680px), reduced-motion.
 css/fonts.css       Self-hosted Inter + Space Grotesk (@font-face, unicode-range subsets).
-sitemap.xml         Every public page.  robots.txt allows all, references sitemap.
+sitemap.xml         Every indexable public page (thank-you.html is noindex and excluded).
+                    robots.txt allows all, references sitemap.
 ```
 
 ## Architecture: `#product-data` is the single source of truth
@@ -41,7 +43,7 @@ product. `js/main.js` parses it and drives both the **quick-view modal** and the
 | `#product-data` (index.html) | kicker, name, status, statusLabel, tagline, long, features[], chips[], media[], links[] — feeds modal + marquee |
 | Card markup (index.html) | Visible card: title, badge, tag, desc, chips, links (duplicates the JSON on purpose: cards render without JS) |
 | ItemList JSON-LD (index.html) | One `SoftwareApplication` per product; keep positions sequential |
-| `apps/<product>.html` | Landing page (only for products with a public page) |
+| `apps/<product>.html` | Landing page (for products with a public app/tool page or in-development showcase) |
 | `privacy/<product>.html` | Policy (only for products that hold user data) |
 | `sitemap.xml` | Add new public pages |
 | `support.html` | One `.support-topic` per product with repo/contact links |
