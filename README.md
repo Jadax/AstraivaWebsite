@@ -19,7 +19,9 @@ index.html          Homepage: hero, featured work (games/apps), tools, browser t
 apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae, snapsquish,
                     wishweaver, vibegaffer, sri-calendar, gmat-trainer, humanizer, chessapex.
 privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, linguatomo, silvae, snapsquish).
-services.html       Services & custom software page (freelance, audits, sponsorships).
+services.html       Services & AI automation page (pricing, project brief form, sponsorships).
+about.html          Founder profile (ProfilePage/Person schema) for Tushant Sharma.
+guides/*.html       Practical SEO guides (e.g. HEIC to JPG on Android) linking to products.
 privacy.html        Site-wide privacy policy.  terms.html  ToS.  support.html  Support.
 contact.html        Contact page (form).  thank-you.html  Post-submit redirect target.
 404.html            Served at ANY missing URL by GitHub Pages → absolute paths only.
@@ -45,6 +47,7 @@ product. `js/main.js` parses it and drives both the **quick-view modal** and the
 | Card markup (index.html) | Visible card: title, badge, tag, desc, chips, links (duplicates the JSON on purpose: cards render without JS) |
 | ItemList JSON-LD (index.html) | One `SoftwareApplication` per product; keep positions sequential |
 | `apps/<product>.html` | Landing page (for products with a public app/tool page or in-development showcase) |
+| `guides/<slug>.html` | Search-intent guide with Article/Breadcrumb/FAQ JSON-LD and product CTA |
 | `privacy/<product>.html` | Policy (only for products that hold user data) |
 | `sitemap.xml` | Add new public pages |
 | `support.html` | One `.support-topic` per product with repo/contact links |
