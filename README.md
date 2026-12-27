@@ -16,9 +16,9 @@ the independent studio of Tushant Sharma. Live at https://astraiva.app via GitHu
 index.html          Homepage: hero, featured work (games/apps), tools, browser tools,
                     studio, FAQ, contact CTA. Holds #product-data JSON (below) + JSON-LD
                     (Organization, WebSite, ItemList of all products, FAQPage).
-apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae,
+apps/*.html         Landing pages: crown-of-scars, stumped, linguatomo, silvae, snapsquish,
                     wishweaver, vibegaffer, sri-calendar, gmat-trainer, humanizer, chessapex.
-privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, linguatomo, silvae).
+privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, linguatomo, silvae, snapsquish).
 services.html       Services & custom software page (freelance, audits, sponsorships).
 privacy.html        Site-wide privacy policy.  terms.html  ToS.  support.html  Support.
 contact.html        Contact page (form).  thank-you.html  Post-submit redirect target.
@@ -104,6 +104,7 @@ Google Play needs a live privacy-policy URL per app. Hosted here:
 | Stumped! | /privacy/stumped.html | /apps/stumped.html |
 | LinguaTomo | /privacy/linguatomo.html | /apps/linguatomo.html |
 | Silvae | /privacy/silvae.html | /apps/silvae.html |
+| SnapSquish | /privacy/snapsquish.html | /apps/snapsquish.html |
 
 Play Console per app: support email `astraiva.apps@gmail.com`; privacy URL from the table;
 Data Safety form must match that app's policy (never declare "no data collected" for apps

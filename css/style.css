@@ -930,6 +930,10 @@ button.featured-media {
   background: linear-gradient(135deg, #3f8f5a, #2a6342 55%, #1a3a2c);
 }
 
+.tile-snapsquish {
+  background: linear-gradient(135deg, #087f6b, #0b4f8a 55%, #1b2a6b);
+}
+
 .tile-gmat {
   background: linear-gradient(135deg, #4a5fb5, #2f4175 55%, #1c2747);
 }
