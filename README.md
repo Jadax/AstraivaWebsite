@@ -29,7 +29,7 @@ js/consent.js       Consent banner + consent-gated tracker loader.
 css/style.css       Design tokens (dark default, [data-theme="light"] overrides),
                     components, responsive (breakpoints: 920px, 680px), reduced-motion.
 css/fonts.css       Self-hosted Inter + Space Grotesk (@font-face, unicode-range subsets).
-sitemap.xml         Every indexable public page (thank-you.html is noindex and excluded).
+sitemap.xml         Every indexable public page (including thank-you.html).
                     robots.txt allows all, references sitemap.
 ```
 
