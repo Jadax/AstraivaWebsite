@@ -1949,3 +1949,78 @@ button.featured-media {
     transform: none;
   }
 }
+
+/* ---------- Guide content: steps, tables, notes ---------- */
+.legal-prose ol {
+  margin: 14px 0 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 10px;
+}
+
+.legal-prose ol li {
+  color: var(--text-2);
+  font-size: 15.5px;
+  padding-left: 4px;
+}
+
+.legal-prose ol li::marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.legal-prose .legal-table-wrap {
+  margin: 18px 0 6px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.legal-prose .legal-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.legal-prose .legal-table th,
+.legal-prose .legal-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-2);
+}
+
+.legal-prose .legal-table th {
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--surface-2);
+}
+
+.legal-prose .legal-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.legal-prose .legal-table td strong {
+  color: var(--text);
+}
+
+.legal-prose .legal-note {
+  font-size: 13.5px;
+  color: var(--text-3, var(--text-2));
+}
+
+.legal-callout > strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.legal-callout[lang="hi"],
+[lang="hi"] .legal-prose {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", system-ui, sans-serif;
+}
