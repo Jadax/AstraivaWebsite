@@ -270,6 +270,18 @@
     });
   });
 
+  /* ---------- Play Store click events ----------
+     Only fires when analytics consent was accepted and gtag exists. */
+  document.addEventListener("click", function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('a[href*="play.google.com/store/apps/details"]') : null;
+    if (!link || typeof window.gtag !== "function") return;
+    window.gtag("event", "play_store_click", {
+      link_url: link.href,
+      link_text: (link.textContent || "").trim().slice(0, 100),
+      page_path: window.location.pathname
+    });
+  });
+
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
