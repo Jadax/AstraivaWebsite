@@ -1,0 +1,35 @@
+# Astraiva
+
+> Astraiva is an independent studio by Tushant Sharma. It makes small Android apps and free browser tools that work offline or on-device, with no ads and no account.
+
+## SnapSquish (Android app)
+
+- [SnapSquish: HEIC to JPG, PDF and KB converter](https://astraiva.app/apps/snapsquish.html): Offline Android app that converts HEIC, WebP, PNG and JPG to JPG, PNG, WebP or PDF. Free plan gives 10 conversions a day; Pro adds exact KB limits, PDF export, 50-image batches and custom save folders.
+- [HEIC to JPG under 200 KB on Android](https://astraiva.app/guides/heic-to-jpg.html)
+- [Resize a photo under 200 KB on Android](https://astraiva.app/guides/resize-photo-to-200kb.html)
+- [Photo resizer for exam and government forms](https://astraiva.app/guides/photo-resizer-for-exam-form.html)
+- [Turn images into a PDF on Android](https://astraiva.app/guides/image-to-pdf.html)
+- [Make a PDF under 200 KB on Android](https://astraiva.app/guides/pdf-under-200-kb.html)
+- [Offline image converter and privacy](https://astraiva.app/guides/offline-image-converter.html)
+- [SnapSquish Hindi guide](https://astraiva.app/guides/hindi.html)
+- [SnapSquish on Google Play](https://play.google.com/store/apps/details?id=com.snapsquish.app)
+
+## Free browser tools
+
+- [Photo size checker](https://astraiva.app/tools/photo-size-checker.html): Check exact file size in KB and pixel dimensions, and see whether a photo fits 20, 50, 100, 200 or 500 KB limits.
+- [Compress image to 200 KB](https://astraiva.app/tools/compress-image-to-200kb.html): Compress a JPG, PNG or WebP to a chosen limit in the browser, with no upload.
+- [Pet-safe plant checker](https://astraiva.app/tools/pet-safe-plants.html): Check whether a houseplant is safe around cats and dogs.
+- [Hiragana and katakana trainer](https://astraiva.app/tools/hiragana-katakana-trainer.html): Practice Japanese kana in the browser.
+
+## Apps
+
+- [SnapSquish](https://astraiva.app/apps/snapsquish.html): HEIC to JPG, PDF and exact KB limits, offline on Android.
+- [Silvae](https://astraiva.app/apps/silvae.html): Plant care, plant ID and journal.
+- [LinguaTomo](https://astraiva.app/apps/linguatomo.html): Calm offline Japanese learning.
+
+## Studio
+
+- [About Astraiva](https://astraiva.app/about.html)
+- [Support](https://astraiva.app/support.html)
+- [Contact](https://astraiva.app/contact.html)
+- [Sitemap](https://astraiva.app/sitemap.xml)

@@ -36,6 +36,7 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": "https://astraiva.app/#organization",
+    "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "astraiva.apps@gmail.com", "url": "https://astraiva.app/contact.html" },
     "name": "Astraiva",
     "url": "https://astraiva.app/",
     "logo": "https://astraiva.app/assets/img/astraiva-logo.png",
@@ -78,7 +79,7 @@
       { "@type": "ListItem", "position": 14, "item": { "@type": "SoftwareApplication", "name": "GMAT 750+ Trainer", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "url": "https://jadax.github.io/GMATTrainer/", "description": "A free, fully local GMAT Focus prep suite with 22 topics, 150+ practice questions, a 2h15m exam simulator and analytics." } },
       { "@type": "ListItem", "position": 15, "item": { "@type": "SoftwareApplication", "name": "Humanizer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "url": "https://jadax.github.io/Humanizer/", "description": "A free, open-source text rewriter that detects 35 AI-writing patterns entirely in the browser, also available as an agent skill." } },
       { "@type": "ListItem", "position": 16, "item": { "@type": "SoftwareApplication", "name": "ChessApex", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "url": "https://jadax.github.io/ChessApex/", "description": "A calm chess training partner with live engine practice, mistake analysis and FSRS spaced repetition. The web app is live; mobile apps are in development." } },
-      { "@type": "ListItem", "position": 17, "item": { "@type": "SoftwareApplication", "name": "SnapSquish: HEIC to JPG", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "url": "https://astraiva.app/apps/snapsquish.html", "description": "An offline Android image converter: HEIC, WebP, PNG and JPG to JPG, PNG or WebP, with batch conversion. Free plan converts 10 photos a day; one-time Pro adds exact size limits like 50/100/200/500 KB, PDF export and 50-image batches. No ads, no account, no watermark." } },
+      { "@type": "ListItem", "position": 17, "item": { "@type": "SoftwareApplication", "name": "SnapSquish: HEIC to JPG", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "url": "https://astraiva.app/apps/snapsquish.html", "description": "An offline Android image converter: HEIC, WebP, PNG and JPG to JPG, PNG or WebP, with batch conversion. Free plan converts 10 photos a day; Pro adds exact size limits like 50/100/200/500 KB, PDF export and 50-image batches on lifetime, monthly or yearly plans. No ads, no account, no watermark." } },
       { "@type": "ListItem", "position": 18, "item": { "@type": "SoftwareApplication", "name": "PM Copilot", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "url": "https://github.com/Jadax/pm-advisor", "description": "A free, open-source Tampermonkey assistant for Planetarium Manager covering match orders, tactics, training, transfers, contracts and staff advice." } }
       ,{ "@type": "ListItem", "position": 19, "item": { "@type": "SoftwareApplication", "name": "Photo Size Checker", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "url": "https://astraiva.app/tools/photo-size-checker.html", "description": "A free no-upload browser tool that shows a photo's exact size in bytes and KB, its pixel dimensions, and whether it fits 20, 50, 100, 200, 500 KB or 1 MB limits." } }
       ,{ "@type": "ListItem", "position": 20, "item": { "@type": "SoftwareApplication", "name": "Compress Image to 200 KB", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "url": "https://astraiva.app/tools/compress-image-to-200kb.html", "description": "A free no-upload browser tool that compresses a JPG, PNG or WebP photo under 200 KB, 100 KB, 50 KB or 20 KB and downloads the JPG." } }
@@ -468,9 +469,10 @@
               <p class="card-tag">Offline HEIC to JPG, with exact KB limits in Pro.</p>
               <p class="card-desc">
                 Convert iPhone HEIC, WebP, PNG and JPG to JPG, PNG, WebP or PDF on Android.
-                The free plan converts up to 10 photos a day in batches of 5. One-time Pro
-                (US$6.99, or ₹249 in India) adds exact limits like 200 KB, PDF export and
-                50-image batches. No ads, no account, no watermark.
+                The free plan converts up to 10 photos a day in batches of 5. Pro adds exact
+                limits like 200 KB, PDF export and 50-image batches. Lifetime is US$6.99
+                (₹249 in India), or choose monthly or yearly in Google Play. No ads, no account,
+                no watermark.
               </p>
               <div class="card-links">
                 <a href="https://play.google.com/store/apps/details?id=com.snapsquish.app" target="_blank" rel="noopener">Google Play <span aria-hidden="true">→ </span></a>
@@ -581,8 +583,6 @@
             </div>
             <div class="browser-tags">
               <span class="chip">Tampermonkey</span>
-              <a class="text-link" href="https://github.com/Jadax/gpro-advisor" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→ </span></a>
-              <a class="text-link" href="https://raw.githubusercontent.com/Jadax/gpro-advisor/main/GPRO_Strategy_Tool.user.js" target="_blank" rel="noopener">Install <span aria-hidden="true">→ </span></a>
               <button class="quick-view quick-view-sm" type="button" data-product="gpro" aria-haspopup="dialog">Details
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
               </button>
@@ -1095,7 +1095,7 @@
       "status": "live",
       "statusLabel": "Android live",
       "tagline": "HEIC to JPG offline. Exact KB limits and PDF are in Pro.",
-      "long": "SnapSquish is an offline Android image converter for the photo that won't upload. The free plan turns iPhone HEIC, WebP, PNG or JPG into JPG, PNG or WebP, with 10 conversions a day and batches of up to 5 images. One-time Pro adds exact limits like 200 KB, PDF export, 50-image batches and custom save folders. No ads, no account, no watermark.",
+      "long": "SnapSquish is an offline Android image converter for the photo that won't upload. The free plan turns iPhone HEIC, WebP, PNG or JPG into JPG, PNG or WebP, with 10 conversions a day and batches of up to 5 images. Pro adds exact limits like 200 KB, PDF export, 50-image batches and custom save folders. Lifetime is one payment; monthly and yearly plans are also in Google Play. No ads, no account, no watermark.",
       "features": [
         "HEIC/HEIF, WebP, PNG and JPG input; JPG, PNG and WebP output (PDF with Pro)",
         "Exact size limits in Pro: 1 MB, 500 KB, 200 KB, 100 KB, 50 KB or custom KB, checked against the real file size",
@@ -1104,7 +1104,7 @@
         "100% offline: no upload, no account, no ads or analytics SDK; originals untouched",
         "English and Hindi, Android 10 and newer"
       ],
-      "chips": ["Android", "Offline", "HEIC → JPG", "Free plan", "One-time Pro"],
+      "chips": ["Android", "Offline", "HEIC → JPG", "Free plan", "Pro plans"],
       "media": [
         { "src": "snapsquish-home.jpg", "alt": "SnapSquish for Android: Make any image fit, HEIC to JPG, PDF and under any KB limit" },
         { "src": "snapsquish-options.jpg", "alt": "SnapSquish options: JPG, PNG, WebP or PDF with a 50, 100, 200 or 500 KB limit" },
@@ -1210,8 +1210,6 @@
       "chips": ["Tampermonkey", "Free"],
       "media": [],
       "links": [
-        { "label": "GitHub", "href": "https://github.com/Jadax/gpro-advisor" },
-        { "label": "Install", "href": "https://raw.githubusercontent.com/Jadax/gpro-advisor/main/GPRO_Strategy_Tool.user.js" }
       ]
     },
     "tm-advisor": {

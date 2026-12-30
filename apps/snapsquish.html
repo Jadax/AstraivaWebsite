@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>SnapSquish: HEIC to JPG &amp; KB Converter | Astraiva</title>
-  <meta name="description" content="SnapSquish converts HEIC, WebP, PNG or JPG to JPG, PNG, WebP or PDF offline on Android. Free plan: 10 photos a day. One-time Pro adds exact KB limits, PDF export and 50-image batches. No ads.">
+  <meta name="description" content="Convert HEIC, WebP, PNG or JPG to JPG or PDF offline on Android. Free plan, no ads. Pro adds exact KB limits, PDF export and 50-image batches.">
   <meta name="author" content="Astraiva, Tushant Sharma">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0c0c11">
@@ -19,7 +19,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://astraiva.app/apps/snapsquish.html">
   <meta property="og:title" content="SnapSquish: HEIC to JPG &amp; KB Converter | Astraiva">
-  <meta property="og:description" content="HEIC to JPG offline on Android. The free plan converts 10 photos a day in batches of 5. One-time Pro adds exact 50/100/200/500 KB limits, PDF export and 50-image batches. No upload, no ads, no account, no watermark.">
+  <meta property="og:description" content="HEIC to JPG offline on Android. Free plan: 10 photos a day, batches of 5. Pro adds exact 50 to 500 KB limits, PDF export and 50-image batches. No ads, no upload, no account.">
   <meta property="og:image" content="https://astraiva.app/assets/img/snapsquish-home.jpg">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="SnapSquish for Android, Make any image fit">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SnapSquish: HEIC to JPG &amp; KB Converter | Astraiva">
-  <meta name="twitter:description" content="HEIC to JPG offline on Android. Free plan converts 10 photos a day in batches of 5. One-time Pro adds exact KB limits, PDF export and 50-image batches. No upload, no ads, no account, no watermark.">
+  <meta name="twitter:description" content="HEIC to JPG offline on Android. Free plan: 10 photos a day, batches of 5. Pro adds exact KB limits, PDF export and 50-image batches. No ads.">
   <meta name="twitter:image" content="https://astraiva.app/assets/img/snapsquish-home.jpg">
   <meta name="twitter:image:alt" content="SnapSquish for Android, Make any image fit">
 
@@ -39,15 +39,17 @@
     "@id": "https://astraiva.app/apps/snapsquish.html#software",
     "name": "SnapSquish: HEIC to JPG & PDF",
     "url": "https://astraiva.app/apps/snapsquish.html",
-    "softwareVersion": "1.2.1",
+    "softwareVersion": "1.3.0",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Android 10 and newer",
-    "description": "An offline Android image converter for HEIC, WebP, PNG and JPG to JPG, PNG or WebP, with batch conversion and originals left untouched. Free plan converts 10 photos a day; one-time Pro adds exact target-size compression, PDF export and 50-image batches. No ads, no account, no watermark.",
+    "description": "An offline Android image converter for HEIC, WebP, PNG and JPG to JPG, PNG or WebP, with batch conversion and originals left untouched. Free plan converts 10 photos a day; Pro adds exact target-size compression, PDF export and 50-image batches on lifetime, monthly or yearly plans. No ads, no account, no watermark.",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.snapsquish.app",
     "installUrl": "https://play.google.com/store/apps/details?id=com.snapsquish.app",
     "offers": [
-      { "@type": "Offer", "name": "Free plan", "price": "0", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "SnapSquish Pro (one-time)", "price": "6.99", "priceCurrency": "USD" }
+      { "@type": "Offer", "name": "Free plan", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.snapsquish.app" },
+      { "@type": "Offer", "name": "SnapSquish Pro Lifetime", "price": "6.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.snapsquish.app", "priceValidUntil": "2027-12-31" },
+      { "@type": "Offer", "name": "SnapSquish Pro Monthly", "price": "1.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.snapsquish.app", "priceValidUntil": "2027-12-31" },
+      { "@type": "Offer", "name": "SnapSquish Pro Yearly", "price": "5.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.snapsquish.app", "priceValidUntil": "2027-12-31" }
     ],
     "featureList": [
       "HEIC/HEIF, WebP, PNG and JPG input; JPG, PNG and WebP output (PDF with Pro)",
@@ -80,6 +82,8 @@
     "name": "Astraiva",
     "url": "https://astraiva.app/",
     "email": "astraiva.apps@gmail.com",
+    "logo": "https://astraiva.app/apple-touch-icon.png",
+    "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "astraiva.apps@gmail.com", "url": "https://astraiva.app/contact.html" },
     "founder": { "@type": "Person", "name": "Tushant Sharma", "url": "https://github.com/Jadax" },
     "sameAs": ["https://github.com/Jadax", "https://ko-fi.com/jadax", "https://www.linkedin.com/company/astraiva-app/"]
   }
@@ -89,7 +93,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Is SnapSquish free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free plan gives you 10 conversions a day, batches of up to 5 images, and JPG, PNG or WebP output without resizing (same pixel dimensions), plus a JPG/WebP quality slider. There are no ads in either plan. SnapSquish Pro is a one-time purchase (US$6.99, or ₹249 in India; local price is shown in Google Play) that adds 50-image batches, exact size limits, PDF export, custom save folders and full metadata." } },
+      { "@type": "Question", "name": "Is SnapSquish free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free plan gives you 10 conversions a day, batches of up to 5 images, and JPG, PNG or WebP output without resizing (same pixel dimensions), plus a JPG/WebP quality slider. There are no ads on any plan. Pro adds 50-image batches, exact size limits, PDF export, custom save folders and full metadata. Pro is a lifetime unlock at US$6.99 (₹249 in India), or choose monthly or yearly in Google Play. Local prices are shown in Google Play." } },
       { "@type": "Question", "name": "Do my photos get uploaded?", "acceptedAnswer": { "@type": "Answer", "text": "No. Conversion runs on your phone and works in airplane mode. SnapSquish has no server, no account, no ads SDK and no analytics SDK. The Google Play Billing library adds the standard INTERNET and network-state permissions so Google Play can process a Pro purchase or restore; SnapSquish's conversion code makes no network calls." } },
       { "@type": "Question", "name": "Does SnapSquish delete or change my originals?", "acceptedAnswer": { "@type": "Answer", "text": "No. Converted copies are saved to Pictures/SnapSquish, or Downloads/SnapSquish for PDFs, or a folder you choose. Original files are never overwritten, moved or deleted. By default, GPS location and camera details are removed from outputs while the date taken is kept." } },
       { "@type": "Question", "name": "Can I make a PDF under 200 KB?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Pro. Pick PDF, add a maximum size such as 200 KB (or a custom KB value), and choose up to 10 images. SnapSquish builds one A4 page per image, lowering quality and image size step by step until the real PDF bytes fit under the limit." } },
@@ -160,7 +164,7 @@
         <div class="legal-hero-inner">
           <p class="section-label">App · Android</p>
           <h1>SnapSquish</h1>
-          <p>HEIC to JPG, exact KB limits and PDF export, all offline. Start free with 10 photos a day at full resolution. One-time Pro adds exact KB limits, PDF export and 50-image batches.</p>
+          <p>HEIC to JPG, exact KB limits and PDF export, all offline. Start free with 10 photos a day at full resolution. Pro adds exact KB limits, PDF export and 50-image batches.</p>
           <div class="legal-meta">
             <span>Status: Live on Google Play</span>
             <span>Astraiva · Tushant Sharma</span>
@@ -195,7 +199,7 @@
           <p>
             There is no SnapSquish account, no upload, no server, no ad SDK and no analytics SDK.
             Conversion works in airplane mode. Only Google Play Billing talks to Google, and only
-            when you buy or restore the optional one-time Pro upgrade.
+            when you buy or restore Pro.
           </p>
 
           <h3>Features</h3>
@@ -215,15 +219,17 @@
             <span class="chip">HEIC → JPG</span>
             <span class="chip">Under 200 KB</span>
             <span class="chip">Free plan</span>
-            <span class="chip">One-time Pro</span>
+            <span class="chip">Pro plans</span>
           </div>
 
           <div class="legal-callout">
             <p>
               <strong>SnapSquish is live on Google Play.</strong> The free plan gives you 10
-              conversions a day and batches of up to 5 images, with no ads. Pro is one payment
-              (US$6.99, or ₹249 in India; local price in Google Play) for 50-image batches, exact
-              size limits, PDF export, custom save folders and full metadata. No subscription.
+              conversions a day and batches of up to 5 images, with no ads. Pro adds 50-image
+              batches, exact size limits, PDF export, custom save folders and full metadata.
+              Lifetime is one payment (US$6.99, or ₹249 in India; local prices in Google Play).
+              Monthly and yearly plans are also available in Google Play and renew unless
+              cancelled there.
             </p>
             <p style="margin-top: 14px;">
               <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.snapsquish.app" target="_blank" rel="noopener">Get it on Google Play</a>
@@ -266,7 +272,7 @@
                 </tr>
                 <tr>
                   <td><strong>SnapSquish</strong></td>
-                  <td>Free plan with no ads. Pro is one payment, not a subscription.</td>
+                  <td>Free plan with no ads. Pro lifetime is one payment; monthly and yearly plans are also in Google Play.</td>
                   <td>No PDF editing, no crop or pixel-size presets, and HEIC decoding uses your phone's built-in decoder, so a rare file may not open on older Android versions.</td>
                 </tr>
               </tbody>
@@ -286,10 +292,10 @@
             HEIC/WebP/PNG/JPG input. No ads, no account, no watermark.
           </p>
           <p>
-            <strong>Pro (one-time purchase):</strong> up to 50 images per batch, target-size
+            <strong>Pro (lifetime, monthly or yearly):</strong> up to 50 images per batch, target-size
             compression (1 MB, 500 KB, 200 KB, 100 KB, 50 KB or custom), PDF export with an optional size
             limit, custom save folders with Android’s folder picker, and “Keep full metadata” when you
-            want it. Prices vary by country and are shown in Google Play before you buy.
+            want it. Lifetime is one payment (US$6.99, or ₹249 in India). Monthly and yearly plans renew automatically unless cancelled in Google Play. Prices vary by country and are shown in Google Play before you buy.
           </p>
 
           <h2>How it works</h2>
@@ -309,7 +315,7 @@
 
           <h2>Questions</h2>
           <h3>Is SnapSquish free?</h3>
-          <p>Yes. The free plan gives you 10 conversions a day, batches of up to 5 images, and JPG, PNG or WebP output without resizing (same pixel dimensions), plus a JPG/WebP quality slider. There are no ads in either plan. SnapSquish Pro is a one-time purchase (US$6.99, or ₹249 in India; local price is shown in Google Play) that adds 50-image batches, exact size limits, PDF export, custom save folders and full metadata.</p>
+          <p>Yes. The free plan gives you 10 conversions a day, batches of up to 5 images, and JPG, PNG or WebP output without resizing (same pixel dimensions), plus a JPG/WebP quality slider. There are no ads on any plan. Pro adds 50-image batches, exact size limits, PDF export, custom save folders and full metadata. Pro is a lifetime unlock at US$6.99 (₹249 in India), or choose monthly or yearly in Google Play. Local prices are shown in Google Play.</p>
           <h3>Do my photos get uploaded?</h3>
           <p>No. Conversion runs on your phone and works in airplane mode. SnapSquish has no server, no account, no ads SDK and no analytics SDK. The Google Play Billing library adds the standard INTERNET and network-state permissions so Google Play can process a Pro purchase or restore; SnapSquish’s conversion code makes no network calls.</p>
           <h3>Does SnapSquish delete or change my originals?</h3>
