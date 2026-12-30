@@ -1,10 +1,15 @@
 # Astraiva
 
-> Astraiva is an independent studio by Tushant Sharma. It makes small Android apps and free browser tools that work offline or on-device, with no ads and no account.
+> Astraiva is an independent studio by Tushant Sharma. It makes small Android apps, free browser tools and licensed game-advisor scripts that work offline or on-device, with no ads.
 
-## SnapSquish (Android app)
+## Android apps
 
 - [SnapSquish: HEIC to JPG, PDF and KB converter](https://astraiva.app/apps/snapsquish.html): Offline Android app that converts HEIC, WebP, PNG and JPG to JPG, PNG, WebP or PDF. Free plan gives 10 conversions a day; Pro adds exact KB limits, PDF export, 50-image batches and custom save folders.
+- [Silvae](https://astraiva.app/apps/silvae.html): Plant care, plant ID, watering schedules and a growth journal. Free core, optional Silvae Plus.
+- [LinguaTomo](https://astraiva.app/apps/linguatomo.html): Calm offline Japanese learning with 1,575 words, kana, kanji, grammar and spaced repetition. Free core, optional Plus.
+
+## SnapSquish guides and free tools
+
 - [HEIC to JPG under 200 KB on Android](https://astraiva.app/guides/heic-to-jpg.html)
 - [Resize a photo under 200 KB on Android](https://astraiva.app/guides/resize-photo-to-200kb.html)
 - [Photo resizer for exam and government forms](https://astraiva.app/guides/photo-resizer-for-exam-form.html)
@@ -16,19 +21,39 @@
 - [SnapSquish Hindi guide](https://astraiva.app/guides/hindi.html)
 - [SnapSquish on Google Play](https://play.google.com/store/apps/details?id=com.snapsquish.app)
 - [SnapSquish GitHub feedback and release notes](https://github.com/Jadax/SnapSquish)
-
-## Free browser tools
-
 - [Photo size checker](https://astraiva.app/tools/photo-size-checker.html): Check exact file size in KB and pixel dimensions, and see whether a photo fits 20, 50, 100, 200 or 500 KB limits.
 - [Compress image to 200 KB](https://astraiva.app/tools/compress-image-to-200kb.html): Compress a JPG, PNG or WebP to a chosen limit in the browser, with no upload.
+
+## Silvae and LinguaTomo guides and free tools
+
+- [How often to water houseplants](https://astraiva.app/guides/how-often-to-water-houseplants.html)
 - [Pet-safe plant checker](https://astraiva.app/tools/pet-safe-plants.html): Check whether a houseplant is safe around cats and dogs.
 - [Hiragana and katakana trainer](https://astraiva.app/tools/hiragana-katakana-trainer.html): Practice Japanese kana in the browser.
+- [Learn hiragana fast](https://astraiva.app/guides/learn-hiragana-fast.html)
+- [Learn Japanese offline](https://astraiva.app/guides/learn-japanese-offline.html)
+- [JLPT N5 vocabulary list](https://astraiva.app/guides/jlpt-n5-vocabulary-list.html)
 
-## Apps
+## Free browser tools from the studio
 
-- [SnapSquish](https://astraiva.app/apps/snapsquish.html): HEIC to JPG, PDF and exact KB limits, offline on Android.
-- [Silvae](https://astraiva.app/apps/silvae.html): Plant care, plant ID and journal.
-- [LinguaTomo](https://astraiva.app/apps/linguatomo.html): Calm offline Japanese learning.
+- [VibeGaffer](https://vibegaffer.astraiva.app/): Fantasy Premier League squad optimizer. Free, source on GitHub.
+- [GMAT 750+ Trainer](https://jadax.github.io/GMATTrainer/): Free local GMAT Focus prep with 22 topics, 150+ questions and an exam simulator.
+- [Humanizer](https://jadax.github.io/Humanizer/): Free open-source text rewriter, 35 AI-writing patterns, runs in the browser.
+- [ChessApex](https://jadax.github.io/ChessApex/): Calm chess training partner with live engine practice and spaced repetition.
+
+## Licensed game-advisor scripts (invite or licence)
+
+- [GPRO Strategy Tool](https://github.com/Jadax/gpro-strategy-tool): Licensed race-strategy advisor for Grand Prix Racing Online.
+- [TM Advisor](https://github.com/Jadax/tm-advisor-showcase): Licensed tactics, scouting and squad advisor for TrophyManager.
+- [FTP Advisor](https://github.com/Jadax/ftp-advisor-showcase): Licensed tactics, training and transfer advisor for From The Pavilion.
+- [PM Copilot](https://github.com/Jadax/pm-copilot): Licensed match advisor and autopilot for Planetarium Manager.
+- [OGame Pilot](https://github.com/Jadax/ogame-pilot-showcase): Licensed automation and strategy engine for OGame 13 (check OGame's rules before use).
+- Request access: [contact the studio](https://astraiva.app/contact.html)
+
+## Services
+
+- [Astraiva Services](https://astraiva.app/services.html): AI workflow automation, lead engines, CRM automation and custom software for growing firms, with fixed scope and pricing.
+- [AI automation for recruitment agencies](https://astraiva.app/ai-automation-for-recruitment-agencies.html)
+- [Monday Report](https://astraiva.app/monday-report.html): Weekly client reports for recruitment agencies from an existing ATS export.
 
 ## Studio
 

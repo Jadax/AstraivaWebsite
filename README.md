@@ -22,6 +22,9 @@ privacy/*.html      Per-product privacy policies (crown-of-scars, stumped, lingu
 services.html       Services & AI automation page (pricing, project brief form, sponsorships).
 about.html          Founder profile (ProfilePage/Person schema) for Tushant Sharma.
 guides/*.html       Practical SEO guides (e.g. HEIC to JPG on Android) linking to products.
+tools/*.html        Free no-upload browser tools (photo size checker, compressor, pet-safe plants, kana trainer).
+monday-report.html  Monday Report service page for recruitment agencies; ai-automation-for-recruitment-agencies.html is the niche page.
+llms.txt            Short product/guide summary for AI crawlers and answer engines.
 privacy.html        Site-wide privacy policy.  terms.html  ToS.  support.html  Support.
 contact.html        Contact page (form).  thank-you.html  Post-submit redirect target.
 404.html            Served at ANY missing URL by GitHub Pages → absolute paths only.
@@ -65,9 +68,13 @@ product. `js/main.js` parses it and drives both the **quick-view modal** and the
 
 ### Content rules (enforced by prior audits)
 
-- **Never overstate status.** Platform chips must match reality: "Web" live + "Mobile soon",
+- **Never overstate status or licensing.** Platform chips must match reality: "Web" live + "Mobile soon",
   not "Android/iOS" for unreleased builds. Status labels: `dev` → "In development",
   `live` → "Live · Free", `free` → "Free · Open source", `private` for unreleased/private.
+  The game-advisor Tampermonkey scripts (GPRO Strategy Tool, TM Advisor, FTP Advisor,
+  PM Copilot, OGame Pilot) are licensed by invite only: use `badge-private`, link their
+  showcase GitHub repos and `contact.html#send-message`, never call them free or open source,
+  and never link a raw install file.
 - **Claims must match the product's own privacy policy** (e.g. Silvae photo-ID is
   server-side via Plant.id/PlantNet — never call it "on-device"; Silvae requires an account).
 - Free claims: the core of each product is free to use, with no ads today; optional paid
