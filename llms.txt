@@ -15,6 +15,7 @@
 - [Offline image converter and privacy](https://astraiva.app/guides/offline-image-converter.html)
 - [SnapSquish Hindi guide](https://astraiva.app/guides/hindi.html)
 - [SnapSquish on Google Play](https://play.google.com/store/apps/details?id=com.snapsquish.app)
+- [SnapSquish GitHub feedback and release notes](https://github.com/Jadax/SnapSquish)
 
 ## Free browser tools
 
