@@ -325,8 +325,8 @@
     var m = n.match(/\.([a-z0-9]+)$/);
     return m ? m[1].toUpperCase() : "Unknown";
   }
-  function show() { drop.parentNode.hidden = true; result.hidden = false; }
-  function reset() { result.hidden = true; drop.parentNode.hidden = false; input.value = ""; }
+  function show() { drop.hidden = true; result.hidden = false; }
+  function reset() { result.hidden = true; drop.hidden = false; input.value = ""; }
 
   function inspect(file) {
     if (!file) return;
