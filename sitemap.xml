@@ -127,6 +127,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astraiva.app/guides/photo-under-50kb.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astraiva.app/guides/signature-under-20kb.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://astraiva.app/guides/image-to-pdf.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>

@@ -8,6 +8,8 @@
 - [HEIC to JPG under 200 KB on Android](https://astraiva.app/guides/heic-to-jpg.html)
 - [Resize a photo under 200 KB on Android](https://astraiva.app/guides/resize-photo-to-200kb.html)
 - [Photo resizer for exam and government forms](https://astraiva.app/guides/photo-resizer-for-exam-form.html)
+- [Resize a photo to under 50 KB on Android](https://astraiva.app/guides/photo-under-50kb.html)
+- [Signature under 20 KB for online forms](https://astraiva.app/guides/signature-under-20kb.html)
 - [Turn images into a PDF on Android](https://astraiva.app/guides/image-to-pdf.html)
 - [Make a PDF under 200 KB on Android](https://astraiva.app/guides/pdf-under-200-kb.html)
 - [Offline image converter and privacy](https://astraiva.app/guides/offline-image-converter.html)
