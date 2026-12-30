@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Photo Size Checker: Is your photo under 200 KB? Free, no upload</title>
+  <meta name="description" content="Check any photo's exact size in KB, pixels and format in your browser. See if it passes 20, 50, 100, 200 or 500 KB limits. No upload, no account.">
+  <meta name="author" content="Astraiva, Tushant Sharma">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0c0c11">
+  <link rel="canonical" href="https://astraiva.app/tools/photo-size-checker.html">
+  <link rel="preload" href="../assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Astraiva">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://astraiva.app/tools/photo-size-checker.html">
+  <meta property="og:title" content="Photo Size Checker: Is your photo under 200 KB? Free, no upload">
+  <meta property="og:description" content="Check any photo's exact size in KB, pixels and format in your browser. See if it passes 20, 50, 100, 200 or 500 KB limits. No upload, no account.">
+  <meta property="og:image" content="https://astraiva.app/assets/img/snapsquish-home.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Photo size checker by Astraiva">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo Size Checker: Is your photo under 200 KB? Free, no upload">
+  <meta name="twitter:description" content="Check any photo's exact size in KB, pixels and format in your browser. See if it passes 20, 50, 100, 200 or 500 KB limits. No upload, no account.">
+  <meta name="twitter:image" content="https://astraiva.app/assets/img/snapsquish-home.jpg">
+  <meta name="twitter:image:alt" content="Photo size checker by Astraiva">
+
+  <!-- Structured data -->
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    try {
+      var t = localStorage.getItem("astraiva-theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <script src="../js/consent.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Size Checker", "url": "https://astraiva.app/tools/photo-size-checker.html", "description": "Check any photo's exact size in KB, pixels and format in your browser. See if it passes 20, 50, 100, 200 or 500 KB limits. No upload, no account.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://astraiva.app/#organization"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Astraiva", "item": "https://astraiva.app/"}, {"@type": "ListItem", "position": 2, "name": "Photo Size Checker"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this photo size checker free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free, has no sign-up and runs in your browser."}}, {"@type": "Question", "name": "Is my photo uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. The file is read on your device. Nothing is sent to a server."}}, {"@type": "Question", "name": "Why does my photo pass here but fail the form?", "acceptedAnswer": {"@type": "Answer", "text": "Some portals count 1 KB as 1,024 bytes and some check pixel dimensions as well as size. If a form rejects your photo, try a slightly smaller limit such as 190 KB and check the pixel requirements in the official notice."}}, {"@type": "Question", "name": "Is 200 KB the same as 200,000 bytes?", "acceptedAnswer": {"@type": "Answer", "text": "This checker uses 1 KB = 1,000 bytes, so 200 KB means 200,000 bytes or fewer. Google Play and Android also use 1 KB = 1,000 bytes."}}, {"@type": "Question", "name": "How do I make a photo smaller on Android?", "acceptedAnswer": {"@type": "Answer", "text": "SnapSquish is a free Android app that converts HEIC, WebP, PNG and JPG into JPG, PNG, WebP or PDF and can hit exact limits like 200 KB, 100 KB or 50 KB. Exact limits are part of the one-time Pro unlock. It works offline."}}]}</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="Astraiva, home">
+        <img class="brand-logo" src="../assets/img/astraiva-logo-black.png" alt="Astraiva" width="164" height="30">
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html#top">Home</a></li>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#tools">Tools</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 13.5A8 8 0 0 1 10.5 4 7.5 7.5 0 1 0 20 13.5Z"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <body>
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="Astraiva, home">
+        <img class="brand-logo" src="../assets/img/astraiva-logo-black.png" alt="Astraiva" width="164" height="30">
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html#top">Home</a></li>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#tools">Tools</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 13.5A8 8 0 0 1 10.5 4 7.5 7.5 0 1 0 20 13.5Z"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  
+  <main id="content">
+
+    <section class="legal-hero">
+      <div class="container">
+        <div class="legal-hero-inner">
+          <p class="section-label">Free tool &middot; Android and desktop &middot; No upload</p>
+          <h1>Is your photo under 200 KB?</h1>
+          <p>Drop a photo to see its exact size in bytes, KB and pixels. The file is checked in your browser. It is never uploaded.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container">
+        <div class="legal-prose" style="max-width: 840px;">
+
+          <div id="checker" class="size-tool">
+            <div id="drop" class="size-drop" role="button" tabindex="0" aria-label="Choose a photo or drop one here">
+              <span class="size-drop-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-4.5-4.5L7 20"/></svg>
+              </span>
+              <strong>Choose a photo</strong>
+              <span>or drag and drop it here</span>
+              <small>JPG, PNG, WebP, HEIC or GIF. Nothing leaves your device.</small>
+              <input id="fileInput" type="file" accept="image/*,.heic,.heif" hidden>
+            </div>
+
+            <div id="result" class="size-result" hidden aria-live="polite">
+              <div class="size-head">
+                <div>
+                  <p class="size-label">File</p>
+                  <h2 id="resName" class="size-name">photo.jpg</h2>
+                </div>
+                <button id="resetBtn" class="btn btn-ghost" type="button">Check another</button>
+              </div>
+              <div class="size-big">
+                <p class="size-label">Exact size</p>
+                <p id="resSize" class="size-number">0 KB</p>
+                <p id="resBytes" class="size-meta">0 bytes</p>
+              </div>
+              <dl class="size-facts">
+                <div><dt>Dimensions</dt><dd id="resDims">-</dd></div>
+                <div><dt>Format</dt><dd id="resType">-</dd></div>
+              </dl>
+              <p id="resNote" class="size-note" hidden></p>
+              <p class="size-label">Fits a limit of</p>
+              <div id="resLimits" class="size-limits"></div>
+              <p class="size-help">1 KB = 1,000 bytes here. Some portals count 1 KB as 1,024 bytes and also check pixel size. Always check the official notice.</p>
+              <div class="legal-callout size-cta">
+                <p><strong>Need to make it fit, or convert HEIC to JPG?</strong> SnapSquish does that offline on Android: exact 50, 100, 200 or 500 KB limits, batch conversion and PDF under 200 KB. Free plan, no ads. One-time Pro for exact limits.</p>
+                <p style="margin-top: 14px;">
+                  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.snapsquish.app" target="_blank" rel="noopener">Get SnapSquish on Google Play</a>
+                  <a class="btn btn-ghost" href="../guides/resize-photo-to-200kb.html">How to make a photo under 200 KB</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <h2>How to use it</h2>
+          <ol>
+            <li><strong>Choose or drop a photo.</strong> You can pick from Photos, Files or your computer.</li>
+            <li><strong>Read the exact size.</strong> You get bytes, KB and pixels, checked on your device.</li>
+            <li><strong>Compare it with the form's limit.</strong> Green means it fits. Red shows how many KB you are over.</li>
+          </ol>
+
+          <h2>Common photo and signature limits</h2>
+          <div class="legal-table-wrap">
+            <table class="legal-table">
+              <thead><tr><th scope="col">Limit</th><th scope="col">Usually needed for</th><th scope="col">Max bytes</th></tr></thead>
+              <tbody>
+                <tr><td><strong>20 KB</strong></td><td>Signatures, thumb impressions, small ID photos</td><td>20,000 bytes</td></tr>
+                <tr><td><strong>50 KB</strong></td><td>Exam and job application photos</td><td>50,000 bytes</td></tr>
+                <tr><td><strong>100 KB</strong></td><td>Documents, certificates, ID proofs</td><td>100,000 bytes</td></tr>
+                <tr><td><strong>200 KB</strong></td><td>Photo and document uploads, marksheets</td><td>200,000 bytes</td></tr>
+                <tr><td><strong>500 KB</strong></td><td>Scans, email attachments</td><td>500,000 bytes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="size-help">These are common patterns, not an official list. Limits differ by portal and change every year. Always check the official notification.</p>
+
+          <h2>Privacy</h2>
+          <p>This page reads the file on your device with JavaScript. There is no upload and no server. SnapSquish takes the same approach on Android: conversion runs on the phone, works in airplane mode, and has no ads, no account and no analytics SDK.</p>
+
+          <h2>Questions</h2>
+          <h3>Is this photo size checker free?</h3>
+          <p>Yes. It is free, has no sign-up and runs in your browser.</p>
+          <h3>Is my photo uploaded?</h3>
+          <p>No. The file is read on your device. Nothing is sent to a server.</p>
+          <h3>Why does my photo pass here but fail the form?</h3>
+          <p>Some portals count 1 KB as 1,024 bytes, and some check pixel dimensions as well as file size. If a form rejects your photo, try a slightly smaller limit such as 190 KB and check the pixel requirements in the official notice.</p>
+          <h3>Is 200 KB the same as 200,000 bytes?</h3>
+          <p>This checker uses 1 KB = 1,000 bytes, so 200 KB means 200,000 bytes or fewer. Android uses the same 1 KB = 1,000 bytes rule.</p>
+          <h3>How do I make a photo smaller on Android?</h3>
+          <p><a href="https://play.google.com/store/apps/details?id=com.snapsquish.app" target="_blank" rel="noopener">SnapSquish</a> is a free Android app that converts HEIC, WebP, PNG and JPG into JPG, PNG, WebP or PDF and can hit exact limits like 200 KB, 100 KB or 50 KB. Exact limits are part of the one-time Pro unlock. It works offline.</p>
+
+          <p class="form-note">Disclosure: SnapSquish is made by Astraiva, the studio behind this free tool. The tool works without the app.</p>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo brand-logo-sm" src="../assets/img/astraiva-logo-black.png" alt="Astraiva" width="120" height="22">
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> Astraiva. Built by Tushant Sharma. Made by hand, no templates.</p>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="https://ko-fi.com/jadax" target="_blank" rel="noopener">Ko-fi</a></li>
+        <li><a href="https://www.linkedin.com/company/astraiva-app/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+      </ul>
+    </div>
+    <p class="footer-note">Product names referenced belong to their respective owners and are used for identification only.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+
+<style>
+  .size-tool { margin: 6px 0 34px; }
+  .size-drop {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 6px; text-align: center; padding: 38px 22px; cursor: pointer;
+    border: 2px dashed var(--border-strong, #3a4b5c); border-radius: 18px;
+    background: var(--surface, #14141b); color: var(--text, #f4f7fa);
+    transition: border-color .2s ease, background .2s ease, transform .2s ease;
+  }
+  .size-drop:hover, .size-drop:focus-visible, .size-drop.dragging {
+    border-color: var(--accent, #7adcce); background: var(--surface-2, #181821);
+  }
+  .size-drop-icon { display: inline-flex; color: var(--accent, #7adcce); }
+  .size-drop strong { font-size: 21px; }
+  .size-drop span { color: var(--text-2, #b0bcc7); }
+  .size-drop small { color: var(--text-3, #92929c); font-size: 13px; margin-top: 4px; }
+  .size-result {
+    border: 1px solid var(--border, #263646); border-radius: 18px;
+    background: var(--surface, #14141b); padding: 22px;
+  }
+  .size-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+  .size-label { margin: 0 0 4px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3, #92929c); }
+  .size-name { margin: 0; font-size: 20px; color: var(--text, #f4f7fa); word-break: break-word; line-height: 1.3; }
+  .size-big { margin: 18px 0 14px; }
+  .size-number { margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -.02em; color: var(--text, #f4f7fa); line-height: 1.1; }
+  .size-meta { margin: 4px 0 0; color: var(--text-2, #b0bcc7); font-size: 15px; }
+  .size-facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 12px; }
+  .size-facts > div { flex: 1 1 160px; padding: 10px 14px; border: 1px solid var(--border, #263646); border-radius: 12px; }
+  .size-facts dt { font-size: 12px; color: var(--text-3, #92929c); text-transform: uppercase; letter-spacing: .05em; }
+  .size-facts dd { margin: 2px 0 0; color: var(--text, #f4f7fa); font-weight: 600; font-size: 16px; }
+  .size-note { margin: 0 0 14px; padding: 10px 14px; border-radius: 12px; background: rgba(242,100,48,.12); color: #ffb99f; font-size: 14px; }
+  .size-limits { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 8px 0 14px; }
+  .size-limit { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border, #263646); font-size: 14px; font-weight: 600; }
+  .size-limit .ok { color: #7adcce; }
+  .size-limit .no { color: #ff9c7c; }
+  .size-limit .sub { display: block; font-size: 12px; font-weight: 400; color: var(--text-3, #92929c); margin-top: 2px; }
+  .size-limit.pass { border-color: rgba(122,220,206,.45); background: rgba(18,148,133,.12); }
+  .size-limit.fail { border-color: rgba(242,100,48,.35); background: rgba(242,100,48,.07); }
+  .size-help { font-size: 13px; color: var(--text-3, #92929c); margin: 10px 0 0; }
+  .size-cta { margin-top: 20px; }
+  @media (max-width: 560px) { .size-number { font-size: 36px; } .size-limit { font-size: 13px; } }
+</style>
+
+<script>
+(function () {
+  "use strict";
+  var drop = document.getElementById("drop");
+  var input = document.getElementById("fileInput");
+  var result = document.getElementById("result");
+  var resetBtn = document.getElementById("resetBtn");
+  var limits = [
+    { kb: 20, label: "20 KB" }, { kb: 50, label: "50 KB" }, { kb: 100, label: "100 KB" },
+    { kb: 200, label: "200 KB" }, { kb: 500, label: "500 KB" }, { kb: 1000, label: "1 MB" }
+  ];
+
+  function human(bytes) {
+    if (bytes < 1000) return bytes + " bytes";
+    if (bytes < 1000000) return (bytes / 1000).toFixed(1) + " KB";
+    return (bytes / 1000000).toFixed(2) + " MB";
+  }
+  function esc(text) {
+    return String(text).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+  function typeLabel(file) {
+    var t = (file.type || "").toLowerCase();
+    if (t) return t.replace("image/", "").toUpperCase().replace("JPEG", "JPG");
+    var n = file.name.toLowerCase();
+    var m = n.match(/\.([a-z0-9]+)$/);
+    return m ? m[1].toUpperCase() : "Unknown";
+  }
+  function show() { drop.parentNode.hidden = true; result.hidden = false; }
+  function reset() { result.hidden = true; drop.parentNode.hidden = false; input.value = ""; }
+
+  function inspect(file) {
+    if (!file) return;
+    window.__toolFile = file;
+    var info = { name: file.name, size: file.size, type: file.type || "", width: 0, height: 0, note: "" };
+    var lower = (file.name + " " + file.type).toLowerCase();
+    if (lower.indexOf("heic") >= 0 || lower.indexOf("heif") >= 0 || /\.(heic|heif)$/.test(file.name.toLowerCase())) {
+      info.note = "This browser cannot read HEIC dimensions. SnapSquish converts HEIC to JPG on Android.";
+    } else {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        info.width = img.naturalWidth; info.height = img.naturalHeight;
+        URL.revokeObjectURL(url); render(info);
+      };
+      img.onerror = function () {
+        info.note = "Dimensions could not be read in this browser. The file size below is still exact.";
+        URL.revokeObjectURL(url); render(info);
+      };
+      img.src = url;
+    }
+    if (info.note) render(info);
+  }
+
+  function render(info) {
+    document.getElementById("resName").textContent = info.name;
+    document.getElementById("resSize").textContent = human(info.size);
+    document.getElementById("resBytes").textContent = info.size.toLocaleString("en-US") + " bytes" + (info.size >= 1000 ? " (counted as 1 KB = 1,000 bytes)" : "");
+    document.getElementById("resDims").textContent = info.width ? info.width.toLocaleString("en-US") + " x " + info.height.toLocaleString("en-US") + " px" : "Not read";
+    document.getElementById("resType").textContent = typeLabel(window.__toolFile || { name: info.name, type: info.type });
+    var note = document.getElementById("resNote");
+    if (info.note) { note.textContent = info.note; note.hidden = false; } else { note.hidden = true; }
+    var html = "";
+    for (var i = 0; i < limits.length; i++) {
+      var limit = limits[i];
+      var max = limit.kb * 1000;
+      var pass = info.size <= max;
+      var diff = Math.abs(info.size - max);
+      html += '<div class="size-limit ' + (pass ? "pass" : "fail") + '"><span>' + limit.label + '</span>' +
+        '<span class="' + (pass ? "ok" : "no") + '">' + (pass ? "Fits" : "Over") +
+        '<span class="sub">' + (pass ? (diff >= 1000 ? (diff / 1000).toFixed(1) + " KB spare" : diff + " bytes spare") : (diff >= 1000 ? (diff / 1000).toFixed(1) + " KB too big" : diff + " bytes too big")) + '</span></span></div>';
+    }
+    document.getElementById("resLimits").innerHTML = html;
+    show();
+  }
+
+  drop.addEventListener("click", function () { input.click(); });
+  drop.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
+  input.addEventListener("change", function () { if (input.files && input.files[0]) inspect(input.files[0]); });
+  ["dragenter", "dragover"].forEach(function (evt) {
+    drop.addEventListener(evt, function (e) { e.preventDefault(); drop.classList.add("dragging"); });
+  });
+  ["dragleave", "drop"].forEach(function (evt) {
+    drop.addEventListener(evt, function (e) { e.preventDefault(); drop.classList.remove("dragging"); });
+  });
+  drop.addEventListener("drop", function (e) {
+    var files = e.dataTransfer && e.dataTransfer.files;
+    if (files && files[0]) inspect(files[0]);
+  });
+  resetBtn.addEventListener("click", reset);
+})();
+</script>
+
+</body>
+</html>
