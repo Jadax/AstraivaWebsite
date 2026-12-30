@@ -96,7 +96,8 @@
       { "@type": "Question", "name": "Is SnapSquish free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free plan gives you 10 conversions a day, batches of up to 5 images, and JPG, PNG or WebP output without resizing (same pixel dimensions), plus a JPG/WebP quality slider. There are no ads on any plan. Pro adds 50-image batches, exact size limits, PDF export, custom save folders and full metadata. Pro is a lifetime unlock at US$6.99 (₹249 in India), or choose monthly or yearly in Google Play. Local prices are shown in Google Play." } },
       { "@type": "Question", "name": "Do my photos get uploaded?", "acceptedAnswer": { "@type": "Answer", "text": "No. Conversion runs on your phone and works in airplane mode. SnapSquish has no server, no account, no ads SDK and no analytics SDK. The Google Play Billing library adds the standard INTERNET and network-state permissions so Google Play can process a Pro purchase or restore; SnapSquish's conversion code makes no network calls." } },
       { "@type": "Question", "name": "Does SnapSquish delete or change my originals?", "acceptedAnswer": { "@type": "Answer", "text": "No. Converted copies are saved to Pictures/SnapSquish, or Downloads/SnapSquish for PDFs, or a folder you choose. Original files are never overwritten, moved or deleted. By default, GPS location and camera details are removed from outputs while the date taken is kept." } },
-      { "@type": "Question", "name": "Can I make a PDF under 200 KB?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Pro. Pick PDF, add a maximum size such as 200 KB (or a custom KB value), and choose up to 10 images. SnapSquish builds one A4 page per image, lowering quality and image size step by step until the real PDF bytes fit under the limit." } },
+      { "@type": "Question", "name": "Can I make a PDF under 200 KB?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Pro. Pick PDF, add a maximum size such as 200 KB (or a custom KB value), and choose up to 10 images. SnapSquish builds one A4 page per image, scaling the page images down step by step until the real PDF bytes fit under the limit." } },
+      { "@type": "Question", "name": "When I convert a batch with a size limit, what gives first: quality or pixel size?", "acceptedAnswer": { "@type": "Answer", "text": "With Pro, for JPG, PNG and WebP the limit applies to each photo separately. SnapSquish lowers JPG or WebP quality first and keeps the original pixel dimensions for as long as it can. It only reduces pixel size when the lowest quality still does not fit, which keeps small text on receipts and documents at full resolution for as long as possible. A PDF with a size limit is different: the limit covers the whole PDF, and SnapSquish fits it by scaling the page images down step by step. Check any receipt or fine print before uploading." } },
       { "@type": "Question", "name": "What happens if a file cannot fit or a HEIC will not open?", "acceptedAnswer": { "@type": "Answer", "text": "SnapSquish checks the actual saved file size and reports a clear failure for any file it cannot convert or fit under the limit, then continues with the rest of the batch. It never reports an oversized file as done, and it will not make an already-small image bigger. HEIC files are decoded by your phone's built-in HEIF decoder, so a rare file may fail on older Android versions." } },
       { "@type": "Question", "name": "Is SnapSquish available on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "No, SnapSquish is an Android app only. It is built for Android phones receiving HEIC photos from an iPhone." } },
       { "@type": "Question", "name": "How do I restore Pro on a new phone?", "acceptedAnswer": { "@type": "Answer", "text": "Sign in with the same Google account, open SnapSquish and restore the Pro purchase from the Pro screen." } }
@@ -190,11 +191,12 @@
 
           <h2>About SnapSquish</h2>
           <p>
-            SnapSquish is an offline image converter for Android 10 and newer, built for the photo that
-            won’t upload. iPhone HEIC photos, WebP files and PNG/JPG images often fail where it
-            matters: an exam form, a job portal, a visa upload, a chat, or an older Windows PC.
-            SnapSquish turns them into JPG, PNG or WebP right on your phone, and Pro adds PDF export
-            and an exact size limit like 200 KB. Your originals stay exactly where they are.
+            SnapSquish is an offline image converter for Android 10 and newer, made for the moment
+            a form asks for a JPG instead of HEIC or a photo under 200 KB. iPhone HEIC photos, WebP
+            files and PNG/JPG images often fail where it matters: an exam form, a job portal, a
+            visa upload, a chat, or an older Windows PC. SnapSquish turns them into JPG, PNG or
+            WebP right on your phone, and Pro adds PDF export and an exact size limit like 200 KB.
+            Your originals stay exactly where they are.
           </p>
           <p>
             There is no SnapSquish account, no upload, no server, no ad SDK and no analytics SDK.
@@ -321,7 +323,9 @@
           <h3>Does SnapSquish delete or change my originals?</h3>
           <p>No. Converted copies are saved to Pictures/SnapSquish, or Downloads/SnapSquish for PDFs, or a folder you choose. Original files are never overwritten, moved or deleted. By default, GPS location and camera details are removed from outputs while the date taken is kept.</p>
           <h3>Can I make a PDF under 200 KB?</h3>
-          <p>Yes, with Pro. Pick PDF, add a maximum size such as 200 KB (or a custom KB value), and choose up to 10 images. SnapSquish builds one A4 page per image, lowering quality and image size step by step until the real PDF bytes fit under the limit.</p>
+          <p>Yes, with Pro. Pick PDF, add a maximum size such as 200 KB (or a custom KB value), and choose up to 10 images. SnapSquish builds one A4 page per image, scaling the page images down step by step until the real PDF bytes fit under the limit.</p>
+          <h3>When I convert a batch with a size limit, what gives first: quality or pixel size?</h3>
+          <p>With Pro, for JPG, PNG and WebP the limit applies to each photo separately. SnapSquish lowers JPG or WebP quality first and keeps the original pixel dimensions for as long as it can. It only reduces pixel size when the lowest quality still does not fit, which keeps small text on receipts and documents at full resolution for as long as possible. A PDF with a size limit is different: the limit covers the whole PDF, and SnapSquish fits it by scaling the page images down step by step. Check any receipt or fine print before uploading.</p>
           <h3>What happens if a file cannot fit or a HEIC will not open?</h3>
           <p>SnapSquish checks the actual saved file size and reports a clear failure for any file it cannot convert or fit under the limit, then continues with the rest of the batch. It never reports an oversized file as done, and it will not make an already-small image bigger. HEIC files are decoded by your phone's built-in HEIF decoder, so a rare file may fail on older Android versions.</p>
           <h3>Is SnapSquish available on iPhone?</h3>
@@ -369,6 +373,9 @@
       </ul>
     </div>
     <p class="footer-note">Product names referenced belong to their respective owners and are used for identification only.</p>
+    <p class="footer-note" style="margin-top: 10px;">
+      <a href="https://sitepatent.com/?utm_source=partner-site&amp;utm_medium=badge" target="_blank" rel="nofollow noopener noreferrer"><img src="https://sitepatent.com/api/badge?style=classic" alt="Listed on SitePatent" height="54" loading="lazy"></a>
+    </p>
   </footer>
 
   <script src="../js/main.js"></script>
