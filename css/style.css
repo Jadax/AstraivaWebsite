@@ -1453,6 +1453,25 @@ button.featured-media {
   border-color: var(--accent);
 }
 
+/* Buttons inside long-form pages must keep their own colours: the generic
+   .legal-prose link rule has higher specificity than .btn-primary and made
+   the Google Play CTA text match its background. */
+.legal-prose a.btn {
+  border-bottom: none;
+}
+
+.legal-prose .btn-primary {
+  color: var(--accent-ink);
+}
+
+.legal-prose .btn-ghost {
+  color: var(--text);
+}
+
+.legal-prose .btn-ghost:hover {
+  color: var(--accent);
+}
+
 .legal-prose strong {
   color: var(--text);
 }
